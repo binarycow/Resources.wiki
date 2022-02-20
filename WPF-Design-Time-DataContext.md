@@ -1,3 +1,5 @@
+[Home](https://github.com/binarycow/Resources/wiki) -> [WPF](https://github.com/binarycow/Resources/wiki/WPF) -> Design Time DataContext
+
 Provides compile-time type safety in XAML for your `DataContext`
 
 ## Option 1: Have your `Control` or `Window` create the `DataContext` instance itself, at both compile time and runtime.
