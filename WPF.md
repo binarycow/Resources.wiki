@@ -1,7 +1,5 @@
 [Home](https://github.com/binarycow/Resources/wiki) -> WPF
 
-A collection of resources I've made and/or found useful.
-
 * [Design Time DataContext][wpf_design-time-datacontext]
 * [Misc. Resources][wpf_misc-resources]
 * [Libraries][wpf_libraries]
